@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sky Fragrance — premium perfumes and attar with delivery across Pakistan.">
+  <title>Sky Fragrance | Luxury Perfumes & Attar</title>
+  <style>
+    :root{--black:#090909;--panel:#151515;--gold:#d5ad57;--gold2:#f1d58d;--muted:#b9b2a3;--white:#fff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--black);color:var(--white);font-family:Arial,Helvetica,sans-serif}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1160px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:#090909ed;border-bottom:1px solid #6e572b}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:15px 0}
+    .brand{font-family:Georgia,serif;color:var(--gold2);font-size:25px;letter-spacing:2px;font-weight:bold}
+    nav{display:flex;gap:20px;flex-wrap:wrap;color:#eee;font-size:14px}
+    nav a:hover,.gold{color:var(--gold2)}
+    .hero{min-height:470px;display:grid;place-items:center;text-align:center;padding:75px 18px;background:linear-gradient(90deg,#000e,#0008),url('https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=1800&q=85') center/cover}
+    .eyebrow{color:var(--gold2);letter-spacing:4px;text-transform:uppercase;font-size:12px}
+    h1{font:clamp(38px,7vw,72px) Georgia,serif;margin:14px 0;color:#fff}
+    .hero p{font-size:18px;color:#eee;max-width:620px;margin:0 auto 25px;line-height:1.6}
+    .btn{display:inline-block;background:var(--gold);color:#15110a;padding:13px 22px;border-radius:3px;font-weight:bold;border:0;cursor:pointer}
+    .btn:hover{background:var(--gold2)}section{padding:65px 0}.section-head{text-align:center;margin-bottom:30px}
+    .section-head h2{font:36px Georgia,serif;color:var(--gold2);margin:0 0 10px}.section-head p{color:var(--muted);margin:0}
+    .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+    .card{background:var(--panel);border:1px solid #3b3020;padding:12px;border-radius:5px}
+    .card img{width:100%;height:220px;object-fit:cover;background:#222;border-radius:3px}
+    .card h3{margin:12px 0 5px;font:20px Georgia,serif;color:var(--gold2)}
+    .card p{color:var(--muted);font-size:13px;min-height:32px;margin:0 0 9px}
+    .price{font-weight:bold;margin-bottom:12px}
+    .card .btn{width:100%;text-align:center;padding:10px}
+    .deals{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+    .deal{background:linear-gradient(135deg,#20190d,#111);border:1px solid var(--gold);padding:28px;text-align:center;border-radius:6px}
+    .deal .amount{font:42px Georgia,serif;color:var(--gold2);margin:10px 0}
+    .deal p{color:#ddd;line-height:1.6}
+    .bottles{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
+    .bottles img{width:100%;height:230px;object-fit:contain;background:#f8f8f8;border-radius:4px;padding:8px}
+    .attar-banner{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:28px;background:#14110b;border:1px solid #5e4925;padding:25px}
+    .attar-banner img{width:100%;height:280px;object-fit:cover}
+    .attar-banner h3{font:30px Georgia,serif;color:var(--gold2)}
+    .attar-banner p{color:#ddd;line-height:1.7}
+    footer{background:#050505;border-top:1px solid #6e572b;padding:35px 0;text-align:center;color:var(--muted)}
+    footer strong{color:var(--gold2)}.wa-float{position:fixed;right:18px;bottom:18px;z-index:20;background:#20bd63;color:#fff;padding:14px 18px;border-radius:30px;font-weight:bold;box-shadow:0 4px 18px #0008}
+    .note{font-size:12px;color:#999;text-align:center;margin-top:18px}
+    @media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}.bottles{grid-template-columns:repeat(2,1fr)}nav{gap:11px}.nav{align-items:flex-start;flex-direction:column}}
+    @media(max-width:560px){.grid{gap:10px}.card img{height:165px}.deals,.attar-banner{grid-template-columns:1fr}.bottles img{height:190px}section{padding:48px 0}.hero{min-height:400px}}
+  </style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#">SKY FRAGRANCE</a>
+  <nav><a href="#home">Home</a><a href="#perfumes">Perfumes</a><a href="#winter">Winter Collection</a><a href="#attar">Attar</a><a href="#bottles">Our Bottles</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<main>
+<section class="hero" id="home"><div>
+  <div class="eyebrow">Luxury fragrances • Premium collection</div>
+  <h1>Find Your Signature Scent</h1>
+  <p>Discover beautiful perfume fragrances and traditional attar. Best quality perfumes hasil karne ke liye abhi rabta karein.</p>
+  <a class="btn" href="https://wa.me/923161832610?text=Assalam-o-Alaikum%2C%20mujhe%20Sky%20Fragrance%20ke%20perfumes%20ki%20details%20chahiye.">Order on WhatsApp</a>
+  <p class="gold" style="font-weight:bold;margin-top:18px">Delivery All Over Pakistan</p>
+</div></section>
+
+<section id="perfumes"><div class="wrap">
+  <div class="section-head"><h2>Our Perfume Collection</h2><p>Explore our popular fragrance inspirations</p></div>
+  <div class="grid" id="productGrid"></div>
+  <p class="note">Fragrance names are used to describe scent inspirations. Sky Fragrance is an independent brand.</p>
+</div></section>
+
+<section id="winter" style="background:#101010"><div class="wrap">
+  <div class="section-head"><h2>Winter Collection</h2><p>Warm, rich and cozy fragrance choices</p></div>
+  <div class="grid" id="winterGrid"></div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="section-head"><h2>Special Combo Deals</h2><p>Choose your favourite bottle combination</p></div>
+  <div class="deals">
+    <div class="deal"><div class="eyebrow">Special Combo</div><div class="amount">Rs. 1,999</div><h3>50ml + 30ml</h3><p>One 50ml perfume bottle + one 30ml perfume bottle</p><a class="btn" href="https://wa.me/923161832610?text=Assalam-o-Alaikum%2C%20mujhe%20Rs.%201999%20wala%2050ml%20%2B%2030ml%20combo%20order%20karna%20hai.">Order This Deal</a></div>
+    <div class="deal"><div class="eyebrow">Value Combo</div><div class="amount">Rs. 2,499</div><h3>50ml + 100ml</h3><p>One 50ml perfume bottle + one 100ml perfume bottle</p><a class="btn" href="https://wa.me/923161832610?text=Assalam-o-Alaikum%2C%20mujhe%20Rs.%202499%20wala%2050ml%20%2B%20100ml%20combo%20order%20karna%20hai.">Order This Deal</a></div>
+  </div>
+  <div class="grid" style="margin-top:20px">
+    <div class="card"><h3>30ml Bottle</h3><div class="price">Rs. 999</div></div>
+    <div class="card"><h3>50ml Bottle</h3><div class="price">Rs. 1,200</div></div>
+    <div class="card"><h3>100ml Bottle</h3><div class="price">Rs. 1,699</div></div>
+    <div class="card"><h3>Delivery</h3><div class="price">All Over Pakistan</div></div>
+  </div>
+</div></section>
+
+<section id="attar" style="background:#101010"><div class="wrap">
+  <div class="section-head"><h2>Attar Collection</h2><p>Traditional fragrance oils also available</p></div>
+  <div class="attar-banner">
+    <img src="https://images.unsplash.com/photo-1615634260167-c8cdede054de?auto=format&fit=crop&w=1000&q=85" alt="Attar and perfume bottles">
+    <div><div class="eyebrow">Pure fragrance experience</div><h3>Attar bhi available hain!</h3><p>Hamare yahan mukhtalif khushbooyon ke attar bhi available hain. Apni pasand ki khushboo aur price maloom karne ke liye WhatsApp par rabta karein.</p><a class="btn" href="https://wa.me/923161832610?text=Assalam-o-Alaikum%2C%20mujhe%20attar%20collection%20ki%20details%20chahiye.">Ask About Attar</a></div>
+  </div>
+</div></section>
+
+<section id="bottles"><div class="wrap">
+  <div class="section-head"><h2>Our Perfume Bottles</h2><p>Choose your preferred bottle style</p></div>
+  <div class="bottles">
+    <img src="images/bottle-1.jpg" alt="Sky Fragrance bottle options">
+    <img src="images/bottle-2.jpg" alt="Perfume bottle with blue cap">
+    <img src="images/bottle-3.jpg" alt="Black perfume bottle options">
+    <img src="images/bottle-4.jpg" alt="Black custom perfume bottle">
+    <img src="images/bottle-5.jpg" alt="Black and clear perfume bottles">
+    <img src="images/bottle-6.jpg" alt="Black perfume bottle">
+    <img src="images/bottle-7.jpg" alt="Dark glass perfume bottle">
+  </div>
+</div></section>
+
+<section id="contact" style="background:#101010"><div class="wrap" style="text-align:center">
+  <div class="section-head"><h2>Contact Sky Fragrance</h2><p>Best quality perfumes hasil karne ke liye abhi rabta karein!</p></div>
+  <p class="gold" style="font-size:22px;font-weight:bold">WhatsApp: 0316 1832610</p>
+  <a class="btn" href="https://wa.me/923161832610?text=Assalam-o-Alaikum%2C%20mujhe%20Sky%20Fragrance%20se%20order%20karna%20hai.">Chat on WhatsApp</a>
+  <p class="gold" style="margin-top:22px">Delivery All Over Pakistan</p>
+</div></section>
+</main>
+
+<footer><div class="wrap"><strong>SKY FRAGRANCE</strong><p>Luxury Perfumes & Attar</p><p>WhatsApp: 03161832610</p><small>© 2026 Sky Fragrance. All rights reserved.</small></div></footer>
+<a class="wa-float" href="https://wa.me/923161832610?text=Assalam-o-Alaikum%2C%20Sky%20Fragrance%20ki%20details%20chahiye.">WhatsApp Order</a>
+
+<script>
+const products = [
+ ["Royal Oud","Rich woody fragrance","1200","photo-1594035910387-fea47794261f"],
+ ["Salisa Spirit","Fresh everyday fragrance","1200","photo-1592945403244-b3fbafd7f539"],
+ ["Sauvage","Fresh aromatic fragrance","1200","photo-1590736969955-71cc94901144"],
+ ["Aventus","Fruity woody fragrance","1200","photo-1594035910387-fea47794261f"],
+ ["Bleu de Chanel","Fresh elegant fragrance","1200","photo-1592945403244-b3fbafd7f539"],
+ ["Khamrah","Warm sweet fragrance","1200","photo-1615634260167-c8cdede054de"],
+ ["Gucci Flora","Floral fragrance","1200","photo-1594035910387-fea47794261f"],
+ ["Baccarat Rouge","Amber sweet fragrance","1200","photo-1592945403244-b3fbafd7f539"],
+ ["One Million","Warm spicy fragrance","1200","photo-1590736969955-71cc94901144"],
+ ["YSL Y","Fresh aromatic fragrance","1200","photo-1594035910387-fea47794261f"],
+ ["White Musk","Soft clean fragrance","1200","photo-1615634260167-c8cdede054de"],
+ ["Oud Wood","Deep woody fragrance","1200","photo-1592945403244-b3fbafd7f539"],
+ ["Black Orchid","Rich floral fragrance","1200","photo-1590736969955-71cc94901144"],
+ ["Eros","Fresh sweet fragrance","1200","photo-1594035910387-fea47794261f"],
+ ["La Vie Est Belle","Sweet floral fragrance","1200","photo-1615634260167-c8cdede054de"],
+ ["Libre","Floral aromatic fragrance","1200","photo-1592945403244-b3fbafd7f539"],
+ ["Hawas","Fresh fruity fragrance","1200","photo-1590736969955-71cc94901144"],
+ ["Oud for Glory","Warm oud fragrance","1200","photo-1594035910387-fea47794261f"],
+ ["Rose Musk","Soft floral musk","1200","photo-1615634260167-c8cdede054de"],
+ ["Amber Oud","Warm amber fragrance","1200","photo-1592945403244-b3fbafd7f539"]
+];
+const winters = ["Khamrah","Royal Oud","Oud Wood","Amber Oud","Oud for Glory","Black Orchid","Baccarat Rouge","One Million"];
+function card(p){
+ const [name,desc,price,img]=p;
+ const url=`https://images.unsplash.com/${img}?auto=format&fit=crop&w=700&q=80`;
+ const msg=encodeURIComponent(`Assalam-o-Alaikum, mujhe ${name} perfume ki details chahiye. 30ml Rs.999, 50ml Rs.1200, 100ml Rs.1699.`);
+ return `<article class="card"><img src="${url}" alt="${name} perfume" loading="lazy"><h3>${name}</h3><p>${desc}</p><div class="price">From Rs. ${price}</div><a class="btn" href="https://wa.me/923161832610?text=${msg}">Order on WhatsApp</a></article>`;
+}
+document.getElementById("productGrid").innerHTML=products.map(card).join("");
+document.getElementById("winterGrid").innerHTML=products.filter(p=>winters.includes(p[0])).map(card).join("");
+</script>
+</body>
+</html>
